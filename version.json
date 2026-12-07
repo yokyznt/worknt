@@ -1,5 +1,5 @@
 {
-  "version": "1.7.0",
-  "notas": "Cómo escribes: 8 ajustes con efecto real y punto de normal en el centro",
+  "version": "1.9.0",
+  "notas": "Seguridad: activación verificada por el servidor y app cifrada. Planes con vencimiento, foto del libro con IA, plantillas y portada, calibrar con foto, tachones y tinta que se gasta",
   "url": "https://github.com/yokyznt/worknt/releases/latest/download/Worknt.apk"
 }
