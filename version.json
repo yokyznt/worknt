@@ -1,5 +1,5 @@
 {
-  "version": "1.5.0",
-  "notas": "Buzón de ideas, cambios y bugs con respuestas",
+  "version": "1.6.0",
+  "notas": "Más segura: ya no pide permiso para instalar apps. Pantalla para actualizar",
   "url": "https://github.com/yokyznt/worknt/releases/latest/download/Worknt.apk"
 }
