@@ -1,5 +1,5 @@
 {
-  "version": "1.9.0",
-  "notas": "Seguridad: activación verificada por el servidor y app cifrada. Planes con vencimiento, foto del libro con IA, plantillas y portada, calibrar con foto, tachones y tinta que se gasta",
+  "version": "1.10.1",
+  "notas": "Ahora Worknt se actualiza solo dentro de la app. Admin con datos de cada compañero al activar. Barras con tope en el 0",
   "url": "https://github.com/yokyznt/worknt/releases/latest/download/Worknt.apk"
 }
