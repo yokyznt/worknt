@@ -1,5 +1,5 @@
 {
-  "version": "1.12.0",
-  "notas": "Worknt 1.12.0: modo cuaderno calibrado por foto, largo por hojas, editar renglones en la hoja, barra Perfeccionar. Ahora es una app nueva: guarda tus datos en la vieja y cÃ¡rgalos aquÃ­.",
+  "version": "1.13.1",
+  "notas": "La barra de navegaciÃ³n del cel ya no tapa los botones de abajo; botÃ³n atrÃ¡s regresa a la secciÃ³n anterior",
   "url": "https://github.com/yokyznt/worknt/releases/latest/download/Worknt.apk"
 }
