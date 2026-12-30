@@ -1,5 +1,5 @@
 {
-  "version": "1.20.0",
-  "notas": "Seleccionar texto y cambiarlo, plantillas, exportar como foto, arreglo del aviso de Play Protect",
+  "version": "1.27.0",
+  "notas": "Bloquea capturas y grabaciones, el teclado ya no tapa el cuadro de la IA, IA en vivo y fotos más reales.",
   "url": "https://github.com/yokyznt/worknt/releases/latest/download/Worknt.apk"
 }
